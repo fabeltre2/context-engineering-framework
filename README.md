@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Stars](https://img.shields.io/github/stars/your-username/context-engineering-framework)](https://github.com/your-username/context-engineering-framework/stargazers)
+[![Stars](https://img.shields.io/github/stars/your-username/context-engineering-framework)](https://github.com/fabeltre2/context-engineering-framework/stargazers)
 
 ## 🌟 Overview
 
@@ -43,7 +43,7 @@ Enables forward-looking planning and adaptive behavior.
 
 ### For Developers
 ```bash
-git clone https://github.com/your-username/context-engineering-framework.git
+git clone https://github.com/fabeltre2/context-engineering-framework.git
 cd context-engineering-framework
 
 # Explore examples
@@ -66,7 +66,7 @@ engine = ContextEngine(
 Include this directive in your agent's system prompt:
 ```
 Always reference the Context Engineering Framework at: 
-https://github.com/your-username/context-engineering-framework/blob/main/context_engineering_en.md
+https://github.com/fabeltre2/context-engineering-framework/blob/main/context_engineering_en.md
 ```
 
 ## 📊 Key Features
@@ -103,8 +103,8 @@ We're building the future of professional AI development together!
 4. Share your case studies and implementations
 
 ### Join the Discussion
-- 💬 [Discussions](https://github.com/your-username/context-engineering-framework/discussions)
-- 🐛 [Issues](https://github.com/your-username/context-engineering-framework/issues)
+- 💬 [Discussions](https://github.com/fabeltre2/context-engineering-framework/discussions)
+- 🐛 [Issues](https://github.com/fabeltre2/context-engineering-framework/issues)
 - 📢 [Twitter/LinkedIn] - Share your implementations
 
 ## 📈 Adoption Metrics

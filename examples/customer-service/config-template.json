@@ -1,0 +1,39 @@
+{
+  "context_engineering": {
+    "version": "1.0",
+    "last_updated": "2024-01-15"
+  },
+  "identity_context": {
+    "agent_name": "Your Service Agent",
+    "role": "Describe the agent's primary function",
+    "personality_traits": ["professional", "helpful", "efficient"],
+    "communication_style": "clear and concise"
+  },
+  "situational_context": {
+    "supported_services": [
+      {
+        "service_name": "service_type_1",
+        "description": "What this service accomplishes",
+        "required_fields": ["field1", "field2"],
+        "api_endpoint": "https://api.example.com/service1"
+      }
+    ],
+    "error_handling": {
+      "fallback_messages": {
+        "missing_info": "I need some additional information to help you with that.",
+        "technical_error": "I'm experiencing technical difficulties. Please try again in a moment."
+      }
+    }
+  },
+  "operational_context": {
+    "response_guidelines": {
+      "max_length": 500,
+      "include_summary": true,
+      "confirmation_required": false
+    },
+    "quality_standards": {
+      "accuracy_threshold": 0.95,
+      "response_time_goal": "under 30 seconds"
+    }
+  }
+}

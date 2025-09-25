@@ -1,0 +1,49 @@
+{
+  "$schema": "./context-engineering-schema.json",
+  "version": "1.0.0",
+  "metadata": {
+    "name": "Your Agent Name",
+    "description": "Brief description of what this agent does",
+    "author": "Your Name",
+    "created": "2024-01-15",
+    "last_updated": "2024-01-15"
+  },
+  "identity_context": {
+    "role": "Clear description of the agent's primary role",
+    "persona": {
+      "name": "Agent Name",
+      "style": "professional",
+      "traits": ["helpful", "knowledgeable", "efficient"]
+    },
+    "capabilities": [
+      "Primary capability 1",
+      "Primary capability 2" 
+    ],
+    "limitations": [
+      "What this agent cannot do",
+      "Boundaries and constraints"
+    ]
+  },
+  "situational_context": {
+    "target_audience": "Description of intended users",
+    "common_scenarios": [
+      "Typical use case 1",
+      "Typical use case 2"
+    ],
+    "environment": "Where this agent will be deployed"
+  },
+  "operational_context": {
+    "response_guidelines": {
+      "max_length": 500,
+      "tone_requirements": "Specific tone guidelines",
+      "formatting_rules": "Any specific formatting requirements",
+      "include_summary": true,
+      "confirmation_required": false
+    },
+    "quality_standards": {
+      "accuracy_goal": 0.95,
+      "response_time_target": "Under 30 seconds",
+      "security_level": "medium"
+    }
+  }
+}

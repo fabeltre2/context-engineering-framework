@@ -1,0 +1,31 @@
+name: CI Checks
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Check Markdown files
+      run: |
+        find . -name "*.md" -exec echo "Checking {}" \;
+        
+    - name: Validate JSON files
+      run: |
+        find . -name "*.json" -exec python -m json.tool {} > /dev/null \;
+        
+  lint:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Markdown Lint
+      uses: actionshub/markdownlint@main
